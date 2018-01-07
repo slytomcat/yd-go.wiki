@@ -9,8 +9,19 @@ YD.go использует разные иконки для показа раз�
 
 ![pause](https://github.com/slytomcat/YD.go/blob/master/icons/dark/pause.png) для темной панели или ![pause](https://github.com/slytomcat/YD.go/blob/master/icons/light/pause.png) для светлой панели, когда демон не активен (не запущен или находится в состоянии паузы)
 
-![error](https://github.com/slytomcat/YD.go/blob/master/icons/dark/error.png) для темной панели или ![error](https://github.com/slytomcat/YD.go/blob/master/icons/light/error.png) для светлой панели, когда демон не может выполнить синхронизацию из-за ошибки (обычно это происходит когда демону не достаточно прав для доступа к файлам/папкам внутри синхронизируемого каталога, или просто нет сетевого соединения с облаком).
+![error](https://github.com/slytomcat/YD.go/blob/master/icons/dark/error.png) для темной панели и для светлой панели, когда демон не может выполнить синхронизацию из-за ошибки (обычно это происходит когда демону не достаточно прав для доступа к файлам/папкам внутри синхронизируемого каталога, или просто нет сетевого соединения с облаком).
 
 Когда демон занимается синхронизацией (индексирует файлы или непосредственно передает/получает данные в/из облака) то иконка показывается с анимацией - по кругу показывается набор из 5 иконок: ![busy1](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy1.png)![busy2](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy2.png)![busy3](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy3.png)![busy4](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy4.png)![busy5](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy5.png) для темной панели или ![busy1](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy1.png)![busy2](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy2.png)![busy3](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy3.png)![busy4](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy4.png)![busy5](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy5.png) для светлой панели.
 
- 
+В меню индикатора показываются данные:
+  - статус
+  - объем доступного на диске пространства
+  - общий размер диска
+  - использованный объем
+  - размер корзины
+
+Также в меню можно открыть Yandex.disk в интернет браузере по умолчанию или открыть в файловом менеджере по умолчанию локальный каталог, синхронизируемый с облаком.
+
+Меню позволяет остановить запущенный и запустить демон если он не запущен.
+
+Язык интерфейса: пока только Английский.
