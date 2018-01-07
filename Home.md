@@ -38,30 +38,30 @@ YD.go использует разные иконки для показа раз�
 
 Пакеты libgtk-3-dev и libappindicator3-dev 
 
-    `sudo apt-get install libgtk-3-dev libappindicator3-dev`
+    sudo apt-get install libgtk-3-dev libappindicator3-dev
 
 Пакет с переработанной версией go-пакета systray
 
-    `go get github.com/slytomcat/systray`
+    go get github.com/slytomcat/systray
 
 Пакет для работы с конфигурационным файлом
 
-    `go get github.com/slytomcat/confJSON`
+    go get github.com/slytomcat/confJSON
 
 Сборка: запускаем в нашем временном каталоге с исходниками
 
-    `go build yd.go`
+    go build yd.go
 
 Если все прошло без ошибок то для вашей платформы будет собран бинарик **yd**.
 
 # Установка
 После успешной сборки просто запустите скрипт install.bash с правами root:
 
-    `sudo ./install.bash`
+    sudo ./install.bash
 
 # Использование
 Вы можете использовать индикатор запуская его вручную 
 
-    `yd`
+    yd
 
 или добавьте запуск индикатора в авто-запуск вашего окружения.
