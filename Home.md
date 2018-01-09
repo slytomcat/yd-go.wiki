@@ -1,11 +1,11 @@
-# YD.go 
-YD.go - простенький индикатор в панель, показывающий текущий статус синхронизации Яндекс.Диска с вашим локальным каталогом. Самой синхронизацией занимается консольная утилита yandex-disk, а индикатор просто показывает текущее состояние дел (обращаясь к утилите yandex-disk).
+# yd-go 
+yd-go - простенький индикатор в панель, показывающий текущий статус синхронизации Яндекс.Диска с вашим локальным каталогом. Самой синхронизацией занимается консольная утилита yandex-disk, а индикатор просто показывает текущее состояние дел (обращаясь к утилите yandex-disk).
 
 ![Screenshot](https://github.com/slytomcat/YD.go/blob/master/Screenshots/indicator%2Bmenu.png)
 
 Яндекс практически отказался разрабатывать GUI решение для Linux. И если вам важно знать, что там сейчас делает их демон синхронизации, то вам придется воспользоваться одним из сторонних решений, таких решений есть несколько, одно из них - [yandex-disk-indicator](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-Yandex-disk). YD.go - является упрощенной версией yandex-disk-indicator и этот индикатор написан на языке GO (yandex-disk-indicator - на Python3).
 
-YD.go использует разные иконки для показа разных состояний демана синхронизации:
+yd-go использует разные иконки для показа разных состояний демана синхронизации:
 
   - ![idle](https://github.com/slytomcat/YD.go/blob/master/icons/dark/idle.png) для темной панели или ![idle](https://github.com/slytomcat/YD.go/blob/master/icons/light/idle.png) для светлой панели, когда демон бездействует (все синхронизировано)
 
@@ -13,7 +13,7 @@ YD.go использует разные иконки для показа раз�
 
   - ![error](https://github.com/slytomcat/YD.go/blob/master/icons/dark/error.png) для темной и для светлой панелей, когда демон не может выполнить синхронизацию из-за ошибки (обычно это происходит когда демону не достаточно прав для доступа к файлам/папкам внутри синхронизируемого каталога, или просто нет сетевого соединения с облаком).
 
-  - Когда демон занимается синхронизацией (индексирует файлы или непосредственно передает/получает данные в/из облака) то иконка показывается с анимацией - по кругу показывается набор из 5 иконок: ![busy1](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy1.png)![busy2](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy2.png)![busy3](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy3.png)![busy4](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy4.png)![busy5](https://github.com/slytomcat/YD.go/blob/master/icons/dark/busy5.png) для темной панели или ![busy1](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy1.png)![busy2](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy2.png)![busy3](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy3.png)![busy4](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy4.png)![busy5](https://github.com/slytomcat/YD.go/blob/master/icons/light/busy5.png) для светлой панели.
+  - Когда демон занимается синхронизацией (индексирует файлы или непосредственно передает/получает данные в/из облака) то иконка показывается с анимацией - по кругу показывается набор из 5 иконок: ![busy1](https://github.com/slytomcat/yd-go/blob/master/icons/dark/busy1.png)![busy2](https://github.com/slytomcat/yd-go/blob/master/icons/dark/busy2.png)![busy3](https://github.com/slytomcat/yd-go/blob/master/icons/dark/busy3.png)![busy4](https://github.com/slytomcat/yd-go/blob/master/icons/dark/busy4.png)![busy5](https://github.com/slytomcat/yd-go/blob/master/icons/dark/busy5.png) для темной панели или ![busy1](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy1.png)![busy2](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy2.png)![busy3](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy3.png)![busy4](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy4.png)![busy5](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy5.png) для светлой панели.
 
 В меню индикатора показываются данные:
   - статус
@@ -52,9 +52,9 @@ YD.go использует разные иконки для показа раз�
 
 Сборка: запускаем в нашем временном каталоге с исходниками
 
-    go build yd.go
+    go build
 
-Если все прошло без ошибок то для вашей платформы будет собран бинарик **yd**.
+Если все прошло без ошибок то для вашей платформы будет собран бинарик **yd-go**.
 
 # Установка
 После успешной сборки просто запустите скрипт install.bash с правами root:
@@ -64,6 +64,6 @@ YD.go использует разные иконки для показа раз�
 # Использование
 Вы можете использовать индикатор запуская его вручную 
 
-    yd
+    yd-go
 
 или добавьте запуск индикатора в авто-запуск вашего окружения.
