@@ -19,7 +19,7 @@ yd-go использует разные иконки для показа раз�
 
 ![busy1](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy1.png)![busy2](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy2.png)![busy3](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy3.png)![busy4](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy4.png)![busy5](https://github.com/slytomcat/yd-go/blob/master/icons/light/busy5.png) для светлой панели.
 
-В меню индикатора показываются данные:
+В **меню индикатора** показываются данные:
   - статус
   - объем доступного на диске пространства
   - общий размер диска
@@ -32,7 +32,7 @@ yd-go использует разные иконки для показа раз�
 
 Меню позволяет остановить запущенный и запустить демон если он не запущен.
 
-Настройки индикатора: пока только вручную (любым текстовым редактором) в файле ~/.config/yd-go/default.cfg
+**Настройки индикатора**: пока только вручную (любым текстовым редактором) в файле ~/.config/yd-go/default.cfg
 Там JSON со следующими полями:
 
 * Conf - путь к конфигурационному файлу yandex-disk (по умолчанию он находится в ~/.config/yandex-disk/config.cfg)
