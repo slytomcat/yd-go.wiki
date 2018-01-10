@@ -3,15 +3,15 @@ yd-go - простенький индикатор в панель, показы�
 
 ![Screenshot](https://github.com/slytomcat/yd-go/blob/master/Screenshots/indicator%2Bmenu.png)
 
-Яндекс практически отказался разрабатывать GUI решение для Linux. И если вам важно знать, что там сейчас делает их демон синхронизации, то вам придется воспользоваться одним из сторонних решений, таких решений есть несколько, одно из них - [yandex-disk-indicator](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-Yandex-disk). YD.go - является упрощенной версией yandex-disk-indicator и этот индикатор написан на языке GO (yandex-disk-indicator - на Python3).
+Яндекс практически отказался разрабатывать GUI решение для Linux. И если вам важно знать, что там сейчас делает их демон синхронизации, то вам придется воспользоваться одним из сторонних решений, таких решений есть несколько, одно из них - [yandex-disk-indicator](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-Yandex-disk). yd-go - является упрощенной версией yandex-disk-indicator и этот индикатор написан на языке GO (yandex-disk-indicator - на Python3).
 
 yd-go использует разные иконки для показа разных состояний демана синхронизации:
 
-  - ![idle](https://github.com/slytomcat/YD.go/blob/master/icons/dark/idle.png) для темной панели или ![idle](https://github.com/slytomcat/YD.go/blob/master/icons/light/idle.png) для светлой панели, когда демон бездействует (все синхронизировано)
+  - ![idle](https://github.com/slytomcat/yd-go/blob/master/icons/dark/idle.png) для темной панели или ![idle](https://github.com/slytomcat/yd-go/blob/master/icons/light/idle.png) для светлой панели, когда демон бездействует (все синхронизировано)
 
-  - ![pause](https://github.com/slytomcat/YD.go/blob/master/icons/dark/pause.png) для темной панели или ![pause](https://github.com/slytomcat/YD.go/blob/master/icons/light/pause.png) для светлой панели, когда демон не активен (не запущен или находится в состоянии паузы)
+  - ![pause](https://github.com/slytomcat/yd-go/blob/master/icons/dark/pause.png) для темной панели или ![pause](https://github.com/slytomcat/yd-go/blob/master/icons/light/pause.png) для светлой панели, когда демон не активен (не запущен или находится в состоянии паузы)
 
-  - ![error](https://github.com/slytomcat/YD.go/blob/master/icons/dark/error.png) для темной и для светлой панелей, когда демон не может выполнить синхронизацию из-за ошибки (обычно это происходит когда демону не достаточно прав для доступа к файлам/папкам внутри синхронизируемого каталога, или просто нет сетевого соединения с облаком).
+  - ![error](https://github.com/slytomcat/yd-go/blob/master/icons/dark/error.png) для темной и для светлой панелей, когда демон не может выполнить синхронизацию из-за ошибки (обычно это происходит когда демону не достаточно прав для доступа к файлам/папкам внутри синхронизируемого каталога, или просто нет сетевого соединения с облаком).
 
   - Когда демон занимается синхронизацией (индексирует файлы или непосредственно передает/получает данные в/из облака) то иконка показывается с анимацией - по кругу показывается набор из 5 иконок:
 
