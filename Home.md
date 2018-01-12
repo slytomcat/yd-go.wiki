@@ -63,6 +63,10 @@ yd-go использует разные иконки для показа раз�
 
     go get github.com/slytomcat/confJSON
 
+Пакет для работы с логированием
+
+    go get github.com/slytomcat/llog
+
 Сборка: запускаем в нашем временном каталоге с исходниками
 
     go build
