@@ -6,8 +6,10 @@ yd-go использует GTK+ для организации своего GUI.
 yd-qgo использует Qt.
 
 В остальном оба индикатора практически не отличаются по своему функционалу.
+
 ###yd-go:
 ![Screenshot](https://github.com/slytomcat/yd-go/blob/master/Screenshots/indicator%2Bmenu.png)
+
 ###yd-go:
 ![Screenshot](https://github.com/slytomcat/yd-qgo/blob/master/Screenshots/yd-qgo.png)
 
