@@ -10,7 +10,7 @@ yd-qgo использует Qt.
 ## yd-go:
 ![Screenshot](https://github.com/slytomcat/yd-go/blob/master/Screenshots/indicator%2Bmenu.png)
 
-## yd-go:
+## yd-qgo:
 ![Screenshot](https://github.com/slytomcat/yd-qgo/blob/master/Screenshots/yd-qgo.png)
 
 Яндекс практически отказался разрабатывать GUI решение для Linux для синхронизации с облаком, сделали только CLI демона. Ну и на том - спасибо. И если вам важно знать, что там сейчас делает их демон синхронизации, то вам придется воспользоваться одним из сторонних решений. Таких решений есть несколько, одно из них - [yandex-disk-indicator](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-Yandex-disk). yd-go/yd-qgo - являются немного упрощенной версией yandex-disk-indicator и эти индикаторы написаны на языке GO (yandex-disk-indicator - на Python3).
