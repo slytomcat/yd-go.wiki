@@ -1,3 +1,3 @@
 Если вы решили поддержать/отблагодарить разработчика, то он будет вам благодарен за любую сумму, которую вы переведете через:
-  - PayPal по e-mail slytomcat@mail.ru или через https://www.paypal.me/SlyTomCat/
+  - PayPal по ссылке https://www.paypal.me/SlyTomCat/
   - Ю-Мани (бывший Yandex.Кошелек) https://yoomoney.ru/to/410011529962523
